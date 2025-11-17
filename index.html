@@ -1,22 +1,37 @@
-<!doctype html>
-<html lang="en">
+<!DOCTYPE html>
+<html>
 
 <head>
-  <meta charset="UTF-8" />
-  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
-  <link rel="stylesheet" href="/src/style.css" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Glsl Canvas</title>
+  <meta charset="utf-8">
+  <title>GlslCanvas</title>
+  <script type="text/javascript"
+    src="dist/GlslCanvas.js"></script>
+  <style>
+    body {
+      background: #101515;
+    }
+
+    #glslCanvas {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+    }
+  </style>
 </head>
 
 <body>
-  <!-- <canvas id="glsl-canvas" data-fragment-url="shaders/main.frag"
-    data-textures="textures/MonaLisa.jpg, textures/hatch_0.jpg, textures/hatch_1.jpg, textures/hatch_2.jpg, textures/hatch_3.jpg, textures/hatch_4.jpg, textures/hatch_5.jpg"
-    >
-  </canvas> -->
-  <canvas id="glsl-canvas" data-fragment-url="shaders/main.frag"></canvas>
-
-  <script type="module" src="/src/main.js"></script>
+  <canvas id="glslCanvas" data-fragment-url="shaders/23_GeneticFaceInit_ref.frag" width="600" height="900"
+    data-textures="data/666.jpeg"></canvas>
 </body>
+<script>
+  var canvas = document.getElementById("glslCanvas");
+  var sandbox = new GlslCanvas(canvas);
+  var texCounter = 0;
+  var sandbox_content = "";
+  var sandbox_title = "";
+  var sandbox_author = "";
+  var sandbox_thumbnail = "";
+</script>
 
 </html>
